@@ -2973,6 +2973,24 @@
             "source": "manual",
             "timestamp": 1795230239538
         },
+        "-P71316psmSCeG4p8y4l": {
+            "dealer": "adeline",
+            "scores": {
+                "adeline": 160,
+                "mark": 90
+            },
+            "source": "manual",
+            "timestamp": 1795330941509
+        },
+        "-P71GNwMgM3HVHb3-Vh4": {
+            "dealer": "mark",
+            "scores": {
+                "adeline": 75,
+                "mark": 160
+            },
+            "source": "manual",
+            "timestamp": 1795334442848
+        },
         "hist_000": {
             "scores": {
                 "adeline": 45,
