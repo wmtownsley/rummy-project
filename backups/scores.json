@@ -3009,6 +3009,33 @@
             "source": "manual",
             "timestamp": 1795669791745
         },
+        "-P8NtgBJOjPcmTF9fuod": {
+            "dealer": "adeline",
+            "scores": {
+                "adeline": 90,
+                "mark": 90
+            },
+            "source": "manual",
+            "timestamp": 1796787848025
+        },
+        "-P8Ntk9z5QTgZtIL2zte": {
+            "dealer": "mark",
+            "scores": {
+                "adeline": 5,
+                "mark": 0
+            },
+            "source": "manual",
+            "timestamp": 1796787864337
+        },
+        "-P8NzQLJaJ_LWOd7cTgf": {
+            "dealer": "adeline",
+            "scores": {
+                "adeline": 110,
+                "mark": 150
+            },
+            "source": "manual",
+            "timestamp": 1796789351899
+        },
         "hist_000": {
             "scores": {
                 "adeline": 45,
